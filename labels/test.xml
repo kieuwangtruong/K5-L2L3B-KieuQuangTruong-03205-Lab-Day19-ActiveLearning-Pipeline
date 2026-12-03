@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="data/test/images/d19_024.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="1" name="data/test/images/d19_035.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="2" name="data/test/images/d19_037.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="3" name="data/test/images/d19_042.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="4" name="data/test/images/d19_049.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="5" name="data/test/images/d19_068.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="6" name="data/test/images/d19_070.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="7" name="data/test/images/d19_084.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="8" name="data/test/images/d19_096.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="9" name="data/test/images/d19_100.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="10" name="data/test/images/d19_106.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="11" name="data/test/images/d19_111.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="12" name="data/test/images/d19_115.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="13" name="data/test/images/d19_123.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="14" name="data/test/images/d19_139.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="15" name="data/test/images/d19_145.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="16" name="data/test/images/d19_160.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="17" name="data/test/images/d19_168.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="18" name="data/test/images/d19_170.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="19" name="data/test/images/d19_174.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="20" name="data/test/images/d19_184.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="21" name="data/test/images/d19_212.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="22" name="data/test/images/d19_214.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="23" name="data/test/images/d19_220.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="24" name="data/test/images/d19_231.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="25" name="data/test/images/d19_253.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="26" name="data/test/images/d19_266.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="27" name="data/test/images/d19_267.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="28" name="data/test/images/d19_272.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+  <image id="29" name="data/test/images/d19_280.jpg" width="480" height="300" reviewed="1">
+    <box label="car" xtl="100.00" ytl="100.00" xbr="150.00" ybr="150.00" occluded="0" z_order="0" />
+  </image>
+</annotations>
